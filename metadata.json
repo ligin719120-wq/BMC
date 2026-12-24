@@ -1,0 +1,6 @@
+{
+  "name": "BMCA Alappuzha - IP Referrals & Revenue Trend Analysis",
+  "description": "Executive 6-month trend analysis dashboard for Believers Church Medical College Hospital (BMCA Alappuzha Health Park to Thiruvalla Main Campus IP Referrals), covering patient volume, departmental revenue, gross vs net income, and payer category distribution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
